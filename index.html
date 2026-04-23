@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<!-- saved from url=(0086)file:///C:/Users/toda.PROGDENCE/Desktop/toda/%E6%98%A5%E3%81%AE%E6%B0%97%E6%B8%A9.html -->
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>春色の想い</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'YuGothic', 'Yu Gothic', 'Noto Sans JP', sans-serif;
+            background: linear-gradient(135deg, #fff5f7 0%, #e3f2fd 100%);
+            min-height: 100vh;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* ヘッダー */
+        .header {
+            background: linear-gradient(90deg, #ff99cc 0%, #99ccff 100%);
+            padding: 40px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '🌸';
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            font-size: 30px;
+            opacity: 0.6;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .header::after {
+            content: '🌸';
+            position: absolute;
+            bottom: 10px;
+            left: 20px;
+            font-size: 30px;
+            opacity: 0.6;
+            animation: float 3.5s ease-in-out infinite;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            margin-bottom: 8px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .header p {
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 14px;
+            font-weight: 300;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+
+        /* メインコンテンツ */
+        .container {
+            max-width: 100%;
+            padding: 20px;
+            padding-bottom: 40px;
+        }
+
+        .story-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 20px rgba(255, 105, 180, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .story-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(255, 105, 180, 0.25);
+        }
+
+        .story-card p {
+            margin-bottom: 15px;
+            color: #555;
+            font-size: 16px;
+            letter-spacing: 0.5px;
+        }
+
+        /* 会話シーン */
+        .dialogue {
+            background: linear-gradient(135deg, #fff0f7 0%, #f0f8ff 100%);
+            border-left: 4px solid #ff99cc;
+            padding: 15px 15px;
+            margin: 20px 0;
+            border-radius: 10px;
+            font-size: 15px;
+            font-style: italic;
+            color: #666;
+        }
+
+        .dialogue-speaker {
+            font-weight: 700;
+            color: #ff69b4;
+            margin-bottom: 5px;
+            font-size: 13px;
+        }
+
+        /* 感情表現 */
+        .emotion {
+            color: #ff69b4;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        /* セクション区切り */
+        .divider {
+            text-align: center;
+            margin: 30px 0;
+            opacity: 0.4;
+            font-size: 20px;
+        }
+
+        /* エンディング */
+        .ending {
+            background: linear-gradient(135deg, #ffd4e5 0%, #c2e5ff 100%);
+            border-radius: 15px;
+            padding: 25px 20px;
+            margin-top: 30px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(255, 105, 180, 0.2);
+        }
+
+        .ending p {
+            color: #333;
+            font-size: 16px;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+
+        .ending-highlight {
+            font-size: 18px;
+            font-weight: 700;
+            color: #ff1493;
+            margin-top: 15px;
+        }
+
+        /* フッター */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #999;
+            font-size: 12px;
+            margin-top: 30px;
+        }
+
+        .footer-emoji {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        /* スマホ最適化 */
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 26px;
+            }
+
+            .story-card {
+                padding: 20px 15px;
+                margin-bottom: 15px;
+            }
+
+            .story-card p {
+                font-size: 15px;
+            }
+
+            .dialogue {
+                font-size: 14px;
+                padding: 12px;
+            }
+
+            body {
+                font-size: 14px;
+                line-height: 1.7;
+            }
+        }
+
+        /* アニメーション */
+        .fade-in {
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ヘッダー -->
+    <div class="header">
+        <h1>春色の想い</h1>
+        <p>〜青春の恋のお話〜</p>
+    </div>
+
+    <!-- メインコンテンツ -->
+    <div class="container">
+        <!-- オープニング -->
+        <div class="story-card fade-in">
+            <p>「なあ、まだ帰らないの？」</p>
+            <p>夕焼けに染まる教室で、彼がそう言った。</p>
+            <p>窓の外は、春の終わり。<br>風がぬるくて、どこか少しだけ寂しい季節。</p>
+        </div>
+
+        <div class="divider">✨</div>
+
+        <!-- 心情描写 -->
+        <div class="story-card fade-in">
+            <p>「……うん、ちょっとだけ」</p>
+            <p>そう答えながら、私はノートの端をいじっていた。<br>本当は、帰る理由なんてとっくに終わってる。</p>
+            <p>ただ、ここにいたかっただけ。<br><span class="emotion">彼と、あと少し。</span></p>
+        </div>
+
+        <div class="divider">💭</div>
+
+        <!-- 関係性 -->
+        <div class="story-card fade-in">
+            <p>彼とは、特別な関係じゃなかった。<br>同じクラスで、たまに話すくらい。<br>席替えで近くになってから、少しだけ距離が縮まっただけ。</p>
+            <p>でも。</p>
+            <div class="dialogue">
+
+                「今日さ、先生めっちゃ機嫌悪くなかった？」<br><br>
+                「わかる、あれ絶対テストのせいだよね」
+            </div>
+            <p>そんな何気ない会話が、<br><span class="emotion">私にとっては一日の中で一番大事な時間</span>だった。</p>
+        </div>
+
+        <div class="divider">💕</div>
+
+        <!-- ターニングポイント -->
+        <div class="story-card fade-in">
+            <p>「さ、帰るか」</p>
+            <p>彼が立ち上がる。</p>
+            <p>その一言で、<span class="emotion">胸の奥がきゅっと締め付けられる。</span></p>
+            <p>――終わる。<br>この時間が<br>このまま、ただのクラスメイトのままで。</p>
+        </div>
+
+        <!-- 勇気 -->
+        <div class="story-card fade-in">
+            <p>「……あのさ」<br>気づいたら、声が出ていた。</p>
+            <p>彼が振り返る。<br>「ん？」</p>
+            <p>その一瞬が、すごく長く感じた。<br><span class="emotion">心臓の音だけがやけにうるさい。</span></p>
+            <div class="dialogue">
+                「来年さ」<br><br>
+                「うん」<br><br>
+                「クラス、離れても……」
+            </div>
+            <p>言葉が詰まる。<br>でも、もう止められなかった。</p>
+            <div class="dialogue">
+            「ちゃんと、話してくれる？」</div>
+
+        <div class="divider">✨</div>
+
+        <!-- クライマックス -->
+        <div class="story-card fade-in">
+            <p>彼は、少しだけ驚いた顔をして。<br>それから、ふっと笑った。</p>
+            <div class="dialogue">
+                「なにそれ。そんなの当たり前じゃん」
+            </div>
+            <p>軽い声だった。<br>いつも通りの、何でもない返事。</p>
+            <p>――でも。<br><span class="emotion">その言葉に、全部が救われた気がした。</span></p>
+            <div class="dialogue">「……そっか」</div>
+            <p>私は笑った。<br>ちゃんと笑えてたと思う。<br>たぶん。</p>
+        </div>
+
+        <div class="divider">🌅</div>
+
+        <!-- エンディング -->
+        <div class="story-card fade-in">
+            <p>教室を出ると、外はもう少しだけ暗くなっていた。</p>
+            <p>並んで歩く帰り道。<br>少しだけ近い距離。<br><span class="emotion">触れそうで、触れない手。</span></p>
+            <p>言えなかった言葉は、まだ胸の中にある。<br>「好き」って、たったそれだけなのに。</p>
+            <p>でも。</p>
+            <p>今日の空気も、夕焼けも、この時間も。<br>全部、ちゃんと覚えておこうと思った。<br>春の温度は、少しだけ高い。</p>
+            <p><span class="emotion">きっと、きみのせいだ。</span></p>
+        </div>
+
+<!-- 最後のメッセージ -->
+<div class="ending">
+    <p>🌸 春の気温 🌸</p>
+    <div class="ending-highlight">〜 恋は、始まったばかり 〜</div>
+</div>
+
+    <!-- フッター -->
+    <div class="footer">
+        <div class="footer-emoji">💕🌸💕</div>
+        <p>© 2026 春色ストーリー</p>
+    </div>
+
+    <script>
+        // スクロール時のアニメーション
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.story-card');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            cards.forEach(card => observer.observe(card));
+        });
+    </script>
+
+</div></div></body></html>
